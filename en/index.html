@@ -10,6 +10,11 @@
     />
     <link rel="alternate" hreflang="fr" href="https://last-rampart.github.io/" />
     <link rel="alternate" hreflang="en" href="https://last-rampart.github.io/en/" />
+    <link rel="alternate" hreflang="es" href="https://last-rampart.github.io/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://last-rampart.github.io/pt/" />
+    <link rel="alternate" hreflang="de" href="https://last-rampart.github.io/de/" />
+    <link rel="alternate" hreflang="it" href="https://last-rampart.github.io/it/" />
+    <link rel="alternate" hreflang="x-default" href="https://last-rampart.github.io/en/" />
     <link rel="icon" type="image/png" href="../assets/icon.png" />
     <meta property="og:title" content="Last Rampart" />
     <meta property="og:description" content="A horde, four poor souls, and you in charge. Turn-based tactics in pixel art, on Android." />
@@ -17,12 +22,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="../style.css?v=2026-11-08" />
+    <link rel="stylesheet" href="../style.css?v=2026-11-29" />
   </head>
   <body>
     <div class="wrap">
       <header class="topbar home">
-        <a href="../" hreflang="fr" lang="fr">Français</a>
+        <nav class="languages">
+          <a href="../" hreflang="fr" lang="fr">Français</a>
+          <a href="../es/" hreflang="es" lang="es">Español</a>
+          <a href="../pt/" hreflang="pt-BR" lang="pt-BR">Português</a>
+          <a href="../de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="../it/" hreflang="it" lang="it">Italiano</a>
+        </nav>
       </header>
 
       <!-- The game's title screen, without its menu: the logo top left, the floating board on the right. -->
@@ -47,7 +58,7 @@
         <div class="grid pairs">
           <div class="panel feature">
             <h3>The monsters warn you</h3>
-            <p>Every ugly shows one turn ahead the tile it's about to whack. Shove it to the right spot and the wallop misses, or lands on its mate. Why do they warn you? It's magic, don't ask.</p>
+            <p>Every ugly shows one turn ahead the tile it's about to whack. Shove it to the right spot and the wallop misses, or lands on its mate. Messed up a move? Undo as often as you like, until the turn is over. Why do they warn you? It's magic, don't ask.</p>
           </div>
           <div class="panel feature">
             <h3>Hamlets burn</h3>
@@ -55,21 +66,26 @@
           </div>
           <div class="panel feature">
             <h3>The maps keep changing</h3>
-            <p>Every map is generated, all 9 bosses included, and the enemy can turn up from any side. Enemies, reinforcements, weather and objectives are drawn at random, so don't bother memorising anything. An optional challenge makes the mission harder, for those who haven't learned yet.</p>
+            <p>Every map is generated, all 9 bosses included, and the enemy can turn up from any side. Before almost every mission, two routes to choose from, each with its own map and reward. Enemies, reinforcements, weather and objectives are drawn at random, so don't bother memorising anything. An optional challenge makes the mission harder, for those who haven't learned yet.</p>
           </div>
           <div class="panel feature">
             <h3>Relics bend the rules</h3>
-            <p>30 trinkets for walking on water or pushing enemies two tiles, with no +1 and no drawback. Fail a relic challenge and you get a "bad luck" instead. Serves you right.</p>
+            <p>43 trinkets for walking on water or pushing enemies two tiles, with no stat bonus and no drawback, 13 of which you first have to earn with an achievement (there are 70). After a boss, a pact gets you two for the price of a "bad luck". Fail a relic challenge and you get the "bad luck" without the relic. Serves you right.</p>
           </div>
           <div class="panel feature">
             <h3>Ten stages to Blackrock</h3>
-            <p>Between missions, credits pay for your soldiers' upgrades, and they need them. A mission takes a few minutes, phone in landscape. Free, paid for by ads: somebody has to cover the wages.</p>
+            <p>Between missions, credits repair the Rampart, or pay for your soldiers' upgrades and one forge weapon each, two to pick from, not both. After the first boss, two passing recruits offer their services. A mission takes a few minutes, phone in landscape. Free, paid for by ads: somebody has to cover the wages.</p>
+          </div>
+          <div class="panel feature">
+            <h3>The daily run, and the sergeant's clauses</h3>
+            <p>Every day, the same run for everybody, a single attempt, and a score to share to prove you lost more slowly than your mates. Won a run? The sergeant brings out his clauses: a smaller Rampart, no starting relic, no undo, or a ladder of ten rungs per company for those who like to suffer in order.</p>
           </div>
         </div>
       </section>
 
       <section>
-        <h2>Three companies, zero volunteers</h2>
+        <h2>Six companies, zero volunteers</h2>
+        <p class="section-lead">The first one is open, and every run you win opens the next. The Free Company is open from the start, with the soldiers of the companies you've already opened. So you've got time.</p>
         <div class="grid">
           <div class="panel company">
             <img class="pixel" src="../assets/company-marchesMilitia.png" alt="" width="72" height="72" />
@@ -93,6 +109,30 @@
               <h3>The Arcane Circle</h3>
               <p>The ugly hits its mate: swap, turn around, pull, blow away.</p>
               <p class="flavor">Two of the four never hit anyone. Nobody knows who hired them.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-winterGuard.png" alt="" width="72" height="72" />
+            <div>
+              <h3>The Winter Guard</h3>
+              <p>Freeze the ground, then push: the brute slides straight into the wall.</p>
+              <p class="flavor">Came south for the pay. They'll leave for the weather.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-barrowFae.png" alt="" width="72" height="72" />
+            <div>
+              <h3>The Barrow Fae</h3>
+              <p>A ring here, a hop there: the brute no longer knows where he lives.</p>
+              <p class="flavor">They treat geometry as a suggestion. The surveyor has resigned.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-freeCompany.png" alt="" width="72" height="72" />
+            <div>
+              <h3>The Free Company</h3>
+              <p>Four units of your choosing, no two alike.</p>
+              <p class="flavor">The sergeant declines all responsibility.</p>
             </div>
           </div>
         </div>
@@ -154,6 +194,10 @@
           <a href="report.html">Report a problem</a>
           <a href="mailto:last.rampart.game@gmail.com">Contact</a>
           <a href="../" hreflang="fr" lang="fr">Français</a>
+          <a href="../es/" hreflang="es" lang="es">Español</a>
+          <a href="../pt/" hreflang="pt-BR" lang="pt-BR">Português</a>
+          <a href="../de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="../it/" hreflang="it" lang="it">Italiano</a>
         </nav>
         <p>© 2026 LastRampart</p>
       </div>

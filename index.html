@@ -10,6 +10,11 @@
     />
     <link rel="alternate" hreflang="fr" href="https://last-rampart.github.io/" />
     <link rel="alternate" hreflang="en" href="https://last-rampart.github.io/en/" />
+    <link rel="alternate" hreflang="es" href="https://last-rampart.github.io/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://last-rampart.github.io/pt/" />
+    <link rel="alternate" hreflang="de" href="https://last-rampart.github.io/de/" />
+    <link rel="alternate" hreflang="it" href="https://last-rampart.github.io/it/" />
+    <link rel="alternate" hreflang="x-default" href="https://last-rampart.github.io/en/" />
     <link rel="icon" type="image/png" href="assets/icon.png" />
     <meta property="og:title" content="Last Rampart" />
     <meta property="og:description" content="Une horde, quatre malheureux, et vous aux commandes. Tactique au tour par tour, en pixel art, sur Android." />
@@ -17,12 +22,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=2026-11-08" />
+    <link rel="stylesheet" href="style.css?v=2026-11-29" />
   </head>
   <body>
     <div class="wrap">
       <header class="topbar home">
-        <a href="en/" hreflang="en" lang="en">English</a>
+        <nav class="languages">
+          <a href="en/" hreflang="en" lang="en">English</a>
+          <a href="es/" hreflang="es" lang="es">Español</a>
+          <a href="pt/" hreflang="pt-BR" lang="pt-BR">Português</a>
+          <a href="de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="it/" hreflang="it" lang="it">Italiano</a>
+        </nav>
       </header>
 
       <!-- L'écran-titre du jeu, sans son menu : le logo en haut à gauche, le plateau qui flotte à droite. -->
@@ -47,7 +58,7 @@
         <div class="grid pairs">
           <div class="panel feature">
             <h3>Les monstres préviennent</h3>
-            <p>Chaque affreux montre un tour à l'avance la case où il va taper. Poussez-le au bon endroit et sa baffe tombe à côté, ou sur son copain. Pourquoi ils préviennent ? C'est magique, cherchez pas.</p>
+            <p>Chaque affreux montre un tour à l'avance la case où il va taper. Poussez-le au bon endroit et sa baffe tombe à côté, ou sur son copain. Un coup de travers ? Annulez autant de fois que vous voulez, tant que le tour n'est pas fini. Pourquoi ils préviennent ? C'est magique, cherchez pas.</p>
           </div>
           <div class="panel feature">
             <h3>Les hameaux crament</h3>
@@ -55,21 +66,26 @@
           </div>
           <div class="panel feature">
             <h3>Les cartes changent tout le temps</h3>
-            <p>Chaque carte est générée, les 9 boss compris, et l'ennemi peut débarquer de n'importe quel côté. Ennemis, renforts, météo et objectifs sont tirés au sort, donc inutile d'apprendre par cœur. Un défi facultatif corse la mission, pour ceux que ça n'a pas encore calmés.</p>
+            <p>Chaque carte est générée, les 9 boss compris, et l'ennemi peut débarquer de n'importe quel côté. Avant presque chaque mission, deux routes au choix, chacune avec sa carte et sa récompense. Ennemis, renforts, météo et objectifs sont tirés au sort, donc inutile d'apprendre par cœur. Un défi facultatif corse la mission, pour ceux que ça n'a pas encore calmés.</p>
           </div>
           <div class="panel feature">
             <h3>Les reliques changent les règles</h3>
-            <p>30 babioles pour marcher sur l'eau ou pousser les ennemis de deux cases, sans +1 ni malus. Ratez un défi à relique et vous récoltez un « pas de chance » à la place. Bien fait.</p>
+            <p>43 babioles pour marcher sur l'eau ou pousser les ennemis de deux cases, sans +1 aux stats ni malus, dont 13 qu'il faut d'abord gagner par un succès (il y en a 70). Après un boss, un pacte vous en donne deux contre un « pas de chance ». Ratez un défi à relique et vous récoltez le « pas de chance » sans la relique. Bien fait.</p>
           </div>
           <div class="panel feature">
             <h3>Dix étapes jusqu'à Roche&#8209;Noire</h3>
-            <p>Entre deux missions, les crédits paient les améliorations de vos soldats, qui en ont bien besoin. Une mission dure quelques minutes, téléphone en paysage. Gratuit, financé par la pub : il faut bien payer la solde de quelqu'un.</p>
+            <p>Entre deux missions, les crédits réparent le Rempart, ou paient les améliorations de vos soldats et une arme de forge chacun, deux au choix, pas les deux. Après le premier boss, deux recrues de passage proposent leurs services. Une mission dure quelques minutes, téléphone en paysage. Gratuit, financé par la pub : il faut bien payer la solde de quelqu'un.</p>
+          </div>
+          <div class="panel feature">
+            <h3>Le run du jour, et les clauses du sergent</h3>
+            <p>Chaque jour, le même run pour tout le monde, une seule tentative, et un score à partager pour prouver que vous avez perdu moins vite que les copains. Un run gagné ? Le sergent sort ses clauses : Rempart plus petit, pas de relique au départ, aucune annulation, ou une échelle de dix échelons par compagnie pour ceux qui aiment souffrir dans l'ordre.</p>
           </div>
         </div>
       </section>
 
       <section>
-        <h2>Trois compagnies, zéro volontaire</h2>
+        <h2>Six compagnies, zéro volontaire</h2>
+        <p class="section-lead">La première est ouverte, et chaque run gagné ouvre la suivante. La Compagnie franche est ouverte d'office, avec les soldats des compagnies déjà ouvertes. Vous avez donc le temps.</p>
         <div class="grid">
           <div class="panel company">
             <img class="pixel" src="assets/company-marchesMilitia.png" alt="" width="72" height="72" />
@@ -93,6 +109,30 @@
               <h3>Le Cercle des arcanes</h3>
               <p>L'affreux tape son copain : échanger, retourner, attirer, souffler.</p>
               <p class="flavor">Deux sur quatre ne tapent jamais. Personne ne sait qui les a engagés.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="assets/company-winterGuard.png" alt="" width="72" height="72" />
+            <div>
+              <h3>La Garde d'Hiver</h3>
+              <p>Geler le sol, puis pousser : l'affreux file tout droit jusqu'au mur.</p>
+              <p class="flavor">Venus du nord pour la solde. Ils repartiront pour le climat.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="assets/company-barrowFae.png" alt="" width="72" height="72" />
+            <div>
+              <h3>Les Farfadets du Tertre</h3>
+              <p>Un rond ici, un saut là : l'affreux ne sait plus où il habite.</p>
+              <p class="flavor">Pour eux, la géométrie est une suggestion. L'arpenteur a démissionné.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="assets/company-freeCompany.png" alt="" width="72" height="72" />
+            <div>
+              <h3>La Compagnie franche</h3>
+              <p>Quatre unités à votre goût, pas deux fois la même.</p>
+              <p class="flavor">Le sergent décline toute responsabilité.</p>
             </div>
           </div>
         </div>
@@ -154,6 +194,10 @@
           <a href="signaler.html">Signaler un problème</a>
           <a href="mailto:last.rampart.game@gmail.com">Contact</a>
           <a href="en/" hreflang="en" lang="en">English</a>
+          <a href="es/" hreflang="es" lang="es">Español</a>
+          <a href="pt/" hreflang="pt-BR" lang="pt-BR">Português</a>
+          <a href="de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="it/" hreflang="it" lang="it">Italiano</a>
         </nav>
         <p>© 2026 LastRampart</p>
       </div>

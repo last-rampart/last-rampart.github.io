@@ -440,3 +440,11 @@ footer nav {
 .beta-ask p {
   margin: 0;
 }
+
+/* Les autres langues du site, en haut à droite : elles passent à la ligne sur un téléphone. */
+.languages {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 14px;
+}

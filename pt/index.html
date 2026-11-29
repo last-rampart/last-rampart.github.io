@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Last Rampart · Tática por turnos</title>
+    <meta
+      name="description"
+      content="Last Rampart, um jogo de tática por turnos em pixel art para Android. Os monstros avisam os tabefes. Você vai perder mesmo assim."
+    />
+    <link rel="alternate" hreflang="fr" href="https://last-rampart.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://last-rampart.github.io/en/" />
+    <link rel="alternate" hreflang="es" href="https://last-rampart.github.io/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://last-rampart.github.io/pt/" />
+    <link rel="alternate" hreflang="de" href="https://last-rampart.github.io/de/" />
+    <link rel="alternate" hreflang="it" href="https://last-rampart.github.io/it/" />
+    <link rel="alternate" hreflang="x-default" href="https://last-rampart.github.io/en/" />
+    <link rel="icon" type="image/png" href="../assets/icon.png" />
+    <meta property="og:title" content="Last Rampart" />
+    <meta property="og:description" content="Uma horda, quatro coitados, e você no comando. Tática por turnos em pixel art, no Android." />
+    <meta property="og:image" content="https://last-rampart.github.io/assets/banner.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../style.css?v=2026-11-29" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="topbar home">
+        <nav class="languages">
+          <a href="../" hreflang="fr" lang="fr">Français</a>
+          <a href="../en/" hreflang="en" lang="en">English</a>
+          <a href="../es/" hreflang="es" lang="es">Español</a>
+          <a href="../de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="../it/" hreflang="it" lang="it">Italiano</a>
+        </nav>
+      </header>
+
+      <!-- A tela de título do jogo, sem o menu: o logo no alto à esquerda, o tabuleiro flutuante à direita. -->
+      <div class="hero">
+        <div class="hero-text">
+          <h1><img class="logo pixel" src="../assets/title.png" alt="Last Rampart" width="420" height="171" /></h1>
+          <p class="tagline">Uma horda desce de Rocha Negra. Você está no caminho. Foi mal.</p>
+          <p class="lead">
+            Um jogo de tática por turnos em que cada monstrengo mostra o alvo com um turno de antecedência. Você tem
+            esse turno para fazer o tabefe errar, ou cair no monstro do lado. Se der ruim, ninguém pode dizer que você
+            não foi avisado.
+          </p>
+          <!-- No dia do lançamento: trocar este botão pelo link da loja
+               https://play.google.com/store/apps/details?id=com.lastrampart.game, e remover a seção #beta. -->
+          <a class="store-button" href="#beta">Entrar no beta fechado</a>
+        </div>
+        <img class="diorama pixel" src="../images/diorama.png" alt="" width="640" height="729" />
+        <p class="signature">Tática medieval por turnos e tabefes</p>
+      </div>
+
+      <section>
+        <h2>Como funciona, mais ou menos</h2>
+        <div class="grid pairs">
+          <div class="panel feature">
+            <h3>Os monstros avisam</h3>
+            <p>Cada monstrengo mostra com um turno de antecedência a casa onde vai bater. Empurre ele para o lugar certo e o tabefe cai do lado, ou no colega dele. Fez besteira? Desfaça quantas vezes quiser, enquanto o turno não acabar. Por que eles avisam? É magia, não pergunta.</p>
+          </div>
+          <div class="panel feature">
+            <h3>Os vilarejos pegam fogo</h3>
+            <p>Cada vilarejo destruído tira um ponto da Muralha, e a Muralha tem que aguentar o run inteiro. Chegou a zero, volta para o começo com os seus arrependimentos. Oba.</p>
+          </div>
+          <div class="panel feature">
+            <h3>Os mapas mudam o tempo todo</h3>
+            <p>Cada mapa é gerado, os 9 chefões inclusive, e o inimigo pode chegar por qualquer lado. Antes de quase toda missão, duas rotas à escolha, cada uma com seu mapa e sua recompensa. Inimigos, reforços, clima e objetivos são sorteados, então nem adianta decorar. Um desafio opcional complica a missão, para quem ainda não tomou jeito.</p>
+          </div>
+          <div class="panel feature">
+            <h3>As relíquias mudam as regras</h3>
+            <p>43 bugigangas para andar sobre a água ou empurrar os inimigos duas casas, sem +1 nos atributos nem desvantagem, e 13 delas você precisa ganhar antes com uma conquista (são 70). Depois de um chefão, um pacto te dá duas em troca de um "azar". Perdeu um desafio de relíquia? Fica com o "azar" e sem a relíquia. Bem feito.</p>
+          </div>
+          <div class="panel feature">
+            <h3>Dez etapas até Rocha Negra</h3>
+            <p>Entre as missões, os créditos consertam a Muralha, ou pagam as melhorias dos seus soldados e uma arma da forja para cada um, duas à escolha, não as duas. Depois do primeiro chefão, dois recrutas de passagem oferecem seus serviços. Uma missão leva poucos minutos, celular na horizontal. Grátis, bancado por anúncios: alguém tem que pagar o soldo.</p>
+          </div>
+          <div class="panel feature">
+            <h3>O run do dia e as cláusulas do sargento</h3>
+            <p>Todo dia, o mesmo run para todo mundo, uma tentativa só, e uma pontuação para compartilhar e provar que você perdeu mais devagar que os amigos. Venceu um run? O sargento tira as cláusulas da gaveta: Muralha menor, nenhuma relíquia no começo, nada de desfazer, ou uma escada de dez degraus por companhia para quem gosta de sofrer em ordem.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Seis companhias, zero voluntários</h2>
+        <p class="section-lead">A primeira já vem aberta, e cada run vencido abre a próxima. A Companhia Avulsa está aberta desde o começo, com os soldados das companhias que você já abriu. Ou seja, tempo você tem.</p>
+        <div class="grid">
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-marchesMilitia.png" alt="" width="72" height="72" />
+            <div>
+              <h3>Os Voluntários Escalados</h3>
+              <p>Um empurra, um queima, um importuna, um atira reto. E uma Muralha só.</p>
+              <p class="flavor">Nenhum se ofereceu. O sargento apontou o dedo.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-stoneWardens.png" alt="" width="72" height="72" />
+            <div>
+              <h3>Os Guardiões das Pedras</h3>
+              <p>Erguer um muro e apresentar o monstrengo: carga, pólvora, arremesso.</p>
+              <p class="flavor">Constroem muros para esmagar gente neles. Que alvenaria estranha.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-arcaneCircle.png" alt="" width="72" height="72" />
+            <div>
+              <h3>O Círculo Arcano</h3>
+              <p>O monstrengo bate no colega: trocar, virar, atrair, soprar.</p>
+              <p class="flavor">Dois dos quatro nunca batem. Ninguém sabe quem contratou.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-winterGuard.png" alt="" width="72" height="72" />
+            <div>
+              <h3>A Guarda do Inverno</h3>
+              <p>Congelar o chão, depois empurrar: o monstrengo desliza até o muro.</p>
+              <p class="flavor">Vieram do norte pelo soldo. Vão embora pelo clima.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-barrowFae.png" alt="" width="72" height="72" />
+            <div>
+              <h3>Os Duendes do Morro</h3>
+              <p>Um círculo aqui, um salto ali: o monstrengo não sabe mais onde mora.</p>
+              <p class="flavor">Para eles, geometria é sugestão. O agrimensor pediu as contas.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-freeCompany.png" alt="" width="72" height="72" />
+            <div>
+              <h3>A Companhia Avulsa</h3>
+              <p>Quatro unidades do seu gosto, nenhuma repetida.</p>
+              <p class="flavor">O sargento se exime de qualquer responsabilidade.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Os GIFs de combate se refazem com make site-gifs (partidas forjadas, .claude/skills/ux-capture/site-gifs.py). -->
+      <section>
+        <h2>Um tabefe vale mais que mil palavras</h2>
+        <div class="shots">
+          <figure>
+            <img src="../images/combat-move.gif" width="800" height="500" loading="lazy" alt="O arqueiro anda duas casas e atira no orc que mira um vilarejo: o orc recua uma casa, a casa vermelha dele sai de cima do vilarejo e a casa atingida pega fogo" />
+            <figcaption>Dois passos, uma flecha. O orc recua, o tabefe dele também, e o vilarejo nunca vai saber do susto que passou.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/combat-push.gif" width="800" height="500" loading="lazy" alt="O lobo anuncia a mordida num vilarejo; o homem de armas chega e empurra ele com o escudo: a casa vermelha vai junto com o lobo, para uma casa vazia" />
+            <figcaption>O lobo tinha reservado o vilarejo. Uma escudada depois, está mordendo grama. Bom apetite.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/combat-turn.gif" width="800" height="500" loading="lazy" alt="O troll e o lobo miram o mesmo vilarejo. Empurrado, o troll agora mira o lobo; no turno inimigo, o ataque número 1 dele mata o lobo, e o ataque número 2 do lobo nunca acontece" />
+            <figcaption>Empurrado, o troll mira o parceiro. No turno inimigo, os tabefes saem em ordem: o número 1 espeta o lobo, o número 2 sumiu. Trabalho em equipe.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/combat-water.gif" width="800" height="500" loading="lazy" alt="O orc anuncia um ataque no homem de armas, que dá uma escudada e joga ele no lago: o orc se afoga e o ataque some junto com ele" />
+            <figcaption>O orc mirava no homem de armas. Ganhou o lago. Ninguém perguntou se ele sabia nadar.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <!-- O beta fechado do Play Store, até o lançamento: grupo do Google, depois inscrição no teste. -->
+      <section id="beta">
+        <h2>O beta fechado, enquanto isso</h2>
+        <p class="section-lead">
+          O jogo ainda não saiu, mas está procurando testadores no Android. É grátis, leva dois minutos, e os passos
+          vão em ordem. O Google gosta de ordem.
+        </p>
+        <ol class="grid steps">
+          <li class="panel feature">
+            <h3>1. Entre no grupo</h3>
+            <p>Abra <a href="https://groups.google.com/g/last-rampart--bta">o grupo dos testadores</a> e clique em "Participar do grupo", com <strong>a mesma conta Google do seu celular</strong>. Senão o Google não reconhece você.</p>
+          </li>
+          <li class="panel feature">
+            <h3>2. Vire testador</h3>
+            <p>Abra <a href="https://play.google.com/apps/testing/com.lastrampart.game">a página de teste</a>, com essa mesma conta, e clique em "Torne-se um testador". Sim, é só isso.</p>
+          </li>
+          <li class="panel feature">
+            <h3>3. Instale o jogo</h3>
+            <p>Instale pela <a href="https://play.google.com/store/apps/details?id=com.lastrampart.game">página dele no Google Play</a>. Ela só abre para testadores: se fizer birra, espere uns minutinhos.</p>
+          </li>
+        </ol>
+        <div class="panel gold beta-ask">
+          <p><strong>Dois favores:</strong> mantenha o jogo instalado por pelo menos 14 dias, e me conte o que está quebrado pelo <a href="../en/report.html">formulário de relato</a> (em inglês). Até "é uma porcaria" serve. Com detalhes, de preferência.</p>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <div class="wrap">
+        <nav>
+          <a href="../en/privacy.html">Política de privacidade</a>
+          <a href="../en/report.html">Relatar um problema</a>
+          <a href="mailto:last.rampart.game@gmail.com">Contato</a>
+          <a href="../" hreflang="fr" lang="fr">Français</a>
+          <a href="../en/" hreflang="en" lang="en">English</a>
+          <a href="../es/" hreflang="es" lang="es">Español</a>
+          <a href="../de/" hreflang="de" lang="de">Deutsch</a>
+          <a href="../it/" hreflang="it" lang="it">Italiano</a>
+        </nav>
+        <p>© 2026 LastRampart</p>
+      </div>
+    </footer>
+  </body>
+</html>

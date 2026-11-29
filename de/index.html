@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Last Rampart · Rundentaktik</title>
+    <meta
+      name="description"
+      content="Last Rampart, ein rundenbasiertes Taktikspiel in Pixel Art für Android. Die Monster sagen ihre Schellen an. Du verlierst trotzdem."
+    />
+    <link rel="alternate" hreflang="fr" href="https://last-rampart.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://last-rampart.github.io/en/" />
+    <link rel="alternate" hreflang="es" href="https://last-rampart.github.io/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://last-rampart.github.io/pt/" />
+    <link rel="alternate" hreflang="de" href="https://last-rampart.github.io/de/" />
+    <link rel="alternate" hreflang="it" href="https://last-rampart.github.io/it/" />
+    <link rel="alternate" hreflang="x-default" href="https://last-rampart.github.io/en/" />
+    <link rel="icon" type="image/png" href="../assets/icon.png" />
+    <meta property="og:title" content="Last Rampart" />
+    <meta property="og:description" content="Eine Horde, vier arme Würstchen, und du hast das Kommando. Rundentaktik in Pixel Art, auf Android." />
+    <meta property="og:image" content="https://last-rampart.github.io/assets/banner.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../style.css?v=2026-11-29" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="topbar home">
+        <nav class="languages">
+          <a href="../" hreflang="fr" lang="fr">Français</a>
+          <a href="../en/" hreflang="en" lang="en">English</a>
+          <a href="../es/" hreflang="es" lang="es">Español</a>
+          <a href="../pt/" hreflang="pt-BR" lang="pt-BR">Português</a>
+          <a href="../it/" hreflang="it" lang="it">Italiano</a>
+        </nav>
+      </header>
+
+      <!-- Le titre du jeu, sans son menu : le logo en haut à gauche, le plateau qui flotte à droite. -->
+      <div class="hero">
+        <div class="hero-text">
+          <h1><img class="logo pixel" src="../assets/title.png" alt="Last Rampart" width="420" height="171" /></h1>
+          <p class="tagline">Eine Horde kommt aus Schwarzfels herunter. Du stehst im Weg. Pech gehabt.</p>
+          <p class="lead">
+            Ein rundenbasiertes Taktikspiel, in dem jedes Biest sein Ziel einen Zug vorher zeigt. In diesem Zug sorgst
+            du dafür, dass die Schelle danebengeht, oder beim Monster nebenan landet. Wenn es schiefgeht: Du wurdest
+            gewarnt.
+          </p>
+          <!-- Le jour de la sortie : remplacer ce bouton par le lien de la fiche
+               https://play.google.com/store/apps/details?id=com.lastrampart.game, et retirer la section #beta. -->
+          <a class="store-button" href="#beta">Zur geschlossenen Beta</a>
+        </div>
+        <img class="diorama pixel" src="../images/diorama.png" alt="" width="640" height="729" />
+        <p class="signature">Mittelalterliche Rundentaktik und Schellen</p>
+      </div>
+
+      <section>
+        <h2>So läuft das, grob</h2>
+        <div class="grid pairs">
+          <div class="panel feature">
+            <h3>Die Monster sagen Bescheid</h3>
+            <p>Jedes Biest zeigt einen Zug vorher das Feld, auf das es gleich haut. Schubs es an die richtige Stelle, und seine Schelle geht daneben, oder auf seinen Kumpel. Falsch gezogen? Mach es rückgängig, so oft du willst, bis der Zug vorbei ist. Warum sie Bescheid sagen? Magie. Frag nicht.</p>
+          </div>
+          <div class="panel feature">
+            <h3>Die Weiler brennen</h3>
+            <p>Jeder zerstörte Weiler kostet das Bollwerk einen Punkt, und das Bollwerk muss den ganzen Run halten. Bei null geht es zurück an den Anfang, mit deinem Bedauern im Gepäck. Juhu.</p>
+          </div>
+          <div class="panel feature">
+            <h3>Die Karten ändern sich ständig</h3>
+            <p>Jede Karte wird generiert, die 9 Bosse inklusive, und der Feind kann von jeder Seite anrücken. Vor fast jeder Mission zwei Wege zur Wahl, jeder mit eigener Karte und Belohnung. Feinde, Verstärkung, Wetter und Ziele werden ausgelost, also spar dir das Auswendiglernen. Eine freiwillige Herausforderung macht die Mission härter, für alle, die es immer noch nicht kapiert haben.</p>
+          </div>
+          <div class="panel feature">
+            <h3>Reliquien verbiegen die Regeln</h3>
+            <p>43 Plunderstücke, um übers Wasser zu laufen oder Feinde zwei Felder weit zu schubsen, ohne +1 auf die Werte und ohne Nachteil, davon 13, die du dir erst mit einem Erfolg verdienen musst (es gibt 70). Nach einem Boss gibt dir ein Pakt zwei davon, gegen ein „Pech“. Vergeigst du eine Reliquien-Herausforderung, kassierst du das „Pech“ ohne die Reliquie. Selbst schuld.</p>
+          </div>
+          <div class="panel feature">
+            <h3>Zehn Etappen bis Schwarzfels</h3>
+            <p>Zwischen zwei Missionen reparieren die Taler das Bollwerk, oder sie zahlen die Upgrades deiner Soldaten und je eine Waffe aus der Schmiede, zwei zur Wahl, nicht beide. Nach dem ersten Boss bieten dir zwei Rekruten auf der Durchreise ihre Dienste an. Eine Mission dauert ein paar Minuten, Handy im Querformat. Kostenlos, bezahlt durch Werbung: Irgendwer muss ja den Sold zahlen.</p>
+          </div>
+          <div class="panel feature">
+            <h3>Der Tagesrun, und die Klauseln des Feldwebels</h3>
+            <p>Jeden Tag derselbe Run für alle, ein einziger Versuch, und eine Punktzahl zum Teilen, als Beweis, dass du langsamer verloren hast als deine Kumpels. Einen Run gewonnen? Dann packt der Feldwebel seine Klauseln aus: ein kleineres Bollwerk, keine Reliquie zum Start, kein Rückgängig, oder eine Leiter mit zehn Stufen pro Kompanie, für alle, die gern der Reihe nach leiden.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Sechs Kompanien, null Freiwillige</h2>
+        <p class="section-lead">Die erste ist offen, und jeder gewonnene Run öffnet die nächste. Die Freie Kompanie ist von Anfang an offen, mit den Soldaten der Kompanien, die du schon geöffnet hast. Du hast also Zeit.</p>
+        <div class="grid">
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-marchesMilitia.png" alt="" width="72" height="72" />
+            <div>
+              <h3>Die Ernannten Freiwilligen</h3>
+              <p>Einer schubst, einer brennt, einer nervt, einer schießt. Ein Bollwerk.</p>
+              <p class="flavor">Keiner hat sich freiwillig gemeldet. Der Feldwebel hat gezeigt.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-stoneWardens.png" alt="" width="72" height="72" />
+            <div>
+              <h3>Die Steinwächter</h3>
+              <p>Eine Wand hochziehen, dann das Biest vorstellen: Sturm, Pulver, Wurf.</p>
+              <p class="flavor">Sie bauen Wände, um Leute daran zu zerquetschen. Komisches Handwerk.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-arcaneCircle.png" alt="" width="72" height="72" />
+            <div>
+              <h3>Der Arkane Zirkel</h3>
+              <p>Das Biest haut seinen Kumpel: tauschen, umdrehen, ziehen, pusten.</p>
+              <p class="flavor">Zwei von vier hauen nie zu. Keiner weiß, wer die angeheuert hat.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-winterGuard.png" alt="" width="72" height="72" />
+            <div>
+              <h3>Die Wintergarde</h3>
+              <p>Boden gefrieren, dann schubsen: das Biest rutscht bis an die Wand.</p>
+              <p class="flavor">Wegen des Solds aus dem Norden gekommen. Wegen des Klimas bald weg.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-barrowFae.png" alt="" width="72" height="72" />
+            <div>
+              <h3>Die Hügelkobolde</h3>
+              <p>Hier ein Ring, da ein Sprung: das Biest weiß nicht mehr, wo es wohnt.</p>
+              <p class="flavor">Für sie ist Geometrie ein Vorschlag. Der Landvermesser hat gekündigt.</p>
+            </div>
+          </div>
+          <div class="panel company">
+            <img class="pixel" src="../assets/company-freeCompany.png" alt="" width="72" height="72" />
+            <div>
+              <h3>Die Freie Kompanie</h3>
+              <p>Vier Einheiten nach Wahl, keine doppelt.</p>
+              <p class="flavor">Der Feldwebel lehnt jede Verantwortung ab.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Les GIF de combat se refont par make site-gifs (parties forgées, .claude/skills/ux-capture/site-gifs.py). -->
+      <section>
+        <h2>Eine Schelle sagt mehr als tausend Worte</h2>
+        <div class="shots">
+          <figure>
+            <img src="../images/combat-move.gif" width="800" height="500" loading="lazy" alt="Der Bogenschütze geht zwei Felder und schießt auf den Ork, der einen Weiler anvisiert: Der Ork wird ein Feld zurückgestoßen, sein rotes Feld rutscht vom Weiler weg, und das Zielfeld fängt Feuer" />
+            <figcaption>Zwei Schritte, ein Pfeil. Der Ork weicht zurück, seine Schelle auch, und der Weiler wird nie erfahren, wie knapp das war.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/combat-push.gif" width="800" height="500" loading="lazy" alt="Der Wolf kündigt seinen Biss auf einen Weiler an; der Waffenknecht geht hin und stößt ihn mit dem Schild weg: Das rote Feld wandert mit dem Wolf auf ein leeres Feld" />
+            <figcaption>Der Wolf hatte den Weiler reserviert. Ein Schildstoß später beißt er ins Gras. Mahlzeit.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/combat-turn.gif" width="800" height="500" loading="lazy" alt="Der Troll und der Wolf visieren denselben Weiler an. Geschubst, zielt der Troll jetzt auf den Wolf; im Zug der Feinde tötet sein Angriff Nummer 1 den Wolf, dessen Angriff Nummer 2 nie stattfindet" />
+            <figcaption>Geschubst, zielt der Troll auf seinen Kumpel. Im Zug der Feinde gehen die Schellen der Reihe nach los: Nummer 1 spießt den Wolf auf, Nummer 2 gibt es nicht mehr. Teamwork.</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/combat-water.gif" width="800" height="500" loading="lazy" alt="Der Ork kündigt einen Angriff auf den Waffenknecht an, der ihn mit dem Schild in den Teich stößt: Der Ork ertrinkt, und sein Angriff verschwindet mit ihm" />
+            <figcaption>Der Ork hatte es auf den Waffenknecht abgesehen. Er bekam den Teich. Keiner hatte gefragt, ob er schwimmen kann.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <!-- La bêta fermée du Play Store, jusqu'à la sortie : groupe Google, puis inscription au test. -->
+      <section id="beta">
+        <h2>Bis dahin: die geschlossene Beta</h2>
+        <p class="section-lead">
+          Das Spiel ist noch nicht draußen, sucht aber Android-Tester. Es ist kostenlos, dauert zwei Minuten, und die
+          Schritte gehen der Reihe nach. Google mag Ordnung.
+        </p>
+        <ol class="grid steps">
+          <li class="panel feature">
+            <h3>1. Der Gruppe beitreten</h3>
+            <p>Öffne <a href="https://groups.google.com/g/last-rampart--bta">die Testergruppe</a> und klick auf „Gruppe beitreten“, mit <strong>demselben Google-Konto wie auf deinem Handy</strong>. Sonst erkennt Google dich nicht.</p>
+          </li>
+          <li class="panel feature">
+            <h3>2. Tester werden</h3>
+            <p>Öffne <a href="https://play.google.com/apps/testing/com.lastrampart.game">die Testseite</a>, mit demselben Konto, und klick auf „Tester werden“. Ja, das war's.</p>
+          </li>
+          <li class="panel feature">
+            <h3>3. Das Spiel installieren</h3>
+            <p>Installier es über <a href="https://play.google.com/store/apps/details?id=com.lastrampart.game">seine Seite bei Google Play</a>. Sie öffnet sich nur für Tester: Wenn sie bockt, gib ihr ein paar Minuten.</p>
+          </li>
+        </ol>
+        <div class="panel gold beta-ask">
+          <p><strong>Zwei Gefallen:</strong> Lass das Spiel mindestens 14 Tage installiert, und sag mir über <a href="../en/report.html">das Meldeformular</a> (auf Englisch), was kaputt ist. Sogar „ist Mist“ ist willkommen. Am besten mit Details.</p>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <div class="wrap">
+        <nav>
+          <a href="../en/privacy.html">Datenschutzerklärung</a>
+          <a href="../en/report.html">Problem melden</a>
+          <a href="mailto:last.rampart.game@gmail.com">Kontakt</a>
+          <a href="../" hreflang="fr" lang="fr">Français</a>
+          <a href="../en/" hreflang="en" lang="en">English</a>
+          <a href="../es/" hreflang="es" lang="es">Español</a>
+          <a href="../pt/" hreflang="pt-BR" lang="pt-BR">Português</a>
+          <a href="../it/" hreflang="it" lang="it">Italiano</a>
+        </nav>
+        <p>© 2026 LastRampart</p>
+      </div>
+    </footer>
+  </body>
+</html>
